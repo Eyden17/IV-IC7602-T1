@@ -4,7 +4,7 @@ ENV PYTHONUNBUFFERED True
 ENV APP_HOME /app
 WORKDIR $APP_HOME
 EXPOSE 8080
-COPY app/..
+COPY app/. .
 
 RUN pip install --nocache-dir -r requeriments.txt
 
